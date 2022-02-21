@@ -1,4 +1,4 @@
-The following notes provide details on local development, testing, builds and deployment:
+The following notes provide details on local development of the plugin:
 
 - [Development](Development)
 - [Testing](testing.md)
