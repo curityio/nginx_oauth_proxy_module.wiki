@@ -1,6 +1,6 @@
 The following notes provide details on local development of the plugin:
 
 - [Development](1.-Development)
-- [Integration Tests](2.-Integration-Tests)
+- [Running Tests](2.-Running-Tests)
 - [Builds](3.-Builds)
-- [Deployment](4.-Docker-Deployment)
+- [Testing Deployment](4.-Testing-Deployment)
